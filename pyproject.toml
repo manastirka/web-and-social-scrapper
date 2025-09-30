@@ -1,0 +1,20 @@
+[project]
+name = "pm-data-tool"
+version = "0.1.0"
+description = "Scrape websites and social content, then chat with the collected insights."
+authors = [{name = "Product Manager Tools"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
